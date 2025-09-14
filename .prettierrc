@@ -1,0 +1,8 @@
+{
+    "plugins": ["@prettier/plugin-xml"],
+    "xmlWhitespaceSensitivity": "ignore",
+    "tabWidth": 2,
+    "useTabs": false,
+    "singleQuote": false,
+    "printWidth": 100
+}

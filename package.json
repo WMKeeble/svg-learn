@@ -1,0 +1,16 @@
+{ "name": "svg-art-template",
+    "version": "0.1.0",
+    "private": true,
+  "scripts": {
+    "dev": "live-server src --port=5173",
+    "start": "npm run dev",
+    "format": "prettier --write \"src/**/*.{svg,html,css,js,json,md}\"",
+    "optimize": "svgo -r -q --config=svgo.config.js src/svg"
+  },
+  "devDependencies": {
+    "live-server": "^1.2.2",
+    "prettier": "^3.3.3",
+    "prettier-plugin-xml": "^3.2.2",
+    "svgo": "^3.3.2"
+  }
+}
